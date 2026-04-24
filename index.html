@@ -3,9 +3,921 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tailwin CSS</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>TAILWIND CSS</title>
 </head>
 <body>
+
+  <!--<div class="w-[90%] m-auto flex justify-between md:justify-centre bg-">
+    
+    <div class="block bg-red md:bg-[blue]">HOME</div>
+    <div class="hidden md:block  lg:bg-red-200 ">ABOUT</div>
+    <div class="hidden md:block lg:bg-[blue]">SERVICE</div>
+    <div class="hidden lg:block lg:bg-[red]">BLOG</div>
+    <div class="hidden lg:block lg:bg-[red]">CONTACT</div>
+  </div>-->
+  <!-- social -->
+<section class="w-full bg-[#F8F9FA] py-3">
+
+  <div class="flex justify-between items-center mx-auto w-[90%]">
+
+    <!-- LEFT: Social Icons -->
+    <div class="flex gap-4">
+      <img src="./image/facebook (4).png" class="w-4 h-4" alt="">
+      <img src="./image/twitter (2).png" class="w-4 h-4" alt="">
+      <img src="./image/instagram (2).png" class="w-4 h-4" alt="">
+      <img src="./image/linkedin (3).png" class="w-4 h-4" alt="">
+    </div>
+
+    <!-- RIGHT: Contact -->
+    <div class="flex items-center gap-4 text-[#46DDB0]">
+
+      <!-- Phone -->
+      <div class="flex items-center gap-2">
+        <img src="./image/phone (1).png" class="w-4 h-4" alt="">
+        <p class="hidden lg:block text-sm">+1 234 5678 9101</p>
+      </div>
+
+      <!-- Email -->
+      <div class="flex items-center gap-2">
+        <img src="./image/email (1).png" class="w-4 h-4" alt="">
+        <p class="hidden lg:block text-sm">info@yourdomain.com</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- nav section -->
+<header class="sticky top-0 z-50 w-full bg-white">
+  <div class="mx-auto flex w-[90%] items-center justify-between py-8">
+
+    <!-- Logo -->
+    <div class="flex items-center">
+      <h2 class="text-[36px] font-medium text-gray-700 md:text-[40px]">
+        Consula
+      </h2>
+      <span class="text-[36px] text-[#46DDB0] md:text-[40px]">.</span>
+    </div>
+
+    <!-- Nav links: show only on large laptop screen -->
+    <nav class="hidden xl:flex gap-10 text-[14px] text-gray-700">
+      <a href="#" class="text-[#46DDB0]">Home</a>
+      <a href="#" class="hover:text-[#46DDB0]">About Us</a>
+      <a href="#" class="hover:text-[#46DDB0]">Team</a>
+      <a href="#" class="hover:text-[#46DDB0]">Services</a>
+      <a href="#" class="hover:text-[#46DDB0]">Testimonials</a>
+      <a href="#" class="hover:text-[#46DDB0]">Blog</a>
+      <a href="#" class="hover:text-[#46DDB0]">Contact</a>
+    </nav>
+
+    <!-- Hamburger: show until xl screen -->
+    <button class="block xl:hidden">
+      <img src="./image/hamburger-menu.png" class="w-8 h-8" alt="menu icon">
+    </button>
+
+  </div>
+</header>
+
+  <!--hero section-->
+  <!-- Hero section -->
+<section class="w-full">
+  <div
+    class="w-full min-h-[430px] md:min-h-[425px] lg:min-h-[500px] bg-[url('./image/hero_2.jpg')] bg-cover bg-center bg-black/50 bg-blend-overlay flex items-center"
+  >
+
+    <!-- Text content -->
+    <div class="w-[90%] mx-auto">
+
+      <h2 class="text-white font-bold leading-tight mb-4
+                 text-[34px] md:text-[40px] lg:text-[52px]
+                 max-w-[600px]">
+        We Are The Best Consulting Agency
+      </h2>
+
+      <p class="text-white leading-relaxed mb-10
+                text-[15px] md:text-[16px]
+                max-w-[520px]">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Laboriosam assumenda ea quo cupiditate facere deleniti fuga officia.
+      </p>
+
+      <button
+        class="bg-[#46DDB0] text-white text-[15px] font-semibold
+               px-8 py-3 rounded-full">
+        Get Started
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- About section -->
+<section class="w-full py-16 bg-white">
+  <div class="w-[90%] mx-auto">
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+      <!-- Left image side -->
+      <div class="relative">
+        <img
+          src="./image/about_1.jpg"
+          alt="About image"
+          class="w-full h-auto object-cover"
+        >
+
+        <!-- Experience box -->
+        <div class="bg-[#007bff] text-white px-8 py-6 
+                    w-[80%] sm:w-[65%] md:w-[55%] lg:w-[70%]
+                    mt-[-60px] ml-auto relative z-10">
+          <h3 class="text-4xl md:text-5xl font-bold">50 years</h3>
+          <p class="uppercase tracking-[0.4em] text-sm md:text-base">
+            of experience
+          </p>
+        </div>
+      </div>
+
+      <!-- Right text side -->
+      <div>
+        <p class="text-[#46DDB0] text-sm uppercase tracking-[0.35em] mb-4">
+          About Us
+        </p>
+
+        <h2 class="font-bold text-[#007bff] leading-tight mb-6
+                   text-[34px] md:text-[42px] lg:text-[48px]">
+          Welcome To Consula
+        </h2>
+
+        <p class="text-gray-500 text-[16px] leading-8 mb-8 max-w-[600px]">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Qui fuga ipsa,
+          repellat blanditiis nihil, consectetur. Consequuntur eum inventore,
+          rem maxime, nisi excepturi ipsam libero ratione adipisci alias eius vero vel!
+        </p>
+
+        <button class="py-3 px-8 bg-[#46DDB0] text-white rounded-full text-[15px]">
+          Learn More
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Our team section -->
+<section class="w-full py-20 bg-white">
+  <div class="w-[90%] mx-auto">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <p class="text-[#46DDB0] tracking-[0.35em] text-sm font-semibold mb-3">
+        TEAM
+      </p>
+
+      <h2 class="text-[#007bff] text-[36px] md:text-[45px] lg:text-[50px] font-bold">
+        Our Team
+      </h2>
+    </div>
+
+    <!-- Team cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-14">
+
+      <!-- Card 1 -->
+      <div class="flex flex-col items-center text-center">
+        <img
+          class="w-[200px] h-[200px] rounded-full object-cover mb-8"
+          src="./image/person_2 (1).jpg"
+          alt="John Rooster"
+        >
+
+        <h3 class="font-semibold text-[20px] text-gray-600 mb-2">
+          John Rooster
+        </h3>
+
+        <p class="font-light text-[13px] text-gray-400 uppercase mb-6">
+          CO-FOUNDER, PRESIDENT
+        </p>
+
+        <p class="text-gray-500 text-[16px] leading-8 max-w-[350px] mb-8">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi at
+          consequatur unde molestiae quidem provident voluptatum deleniti quo
+          iste error eos est praesentium distinctio cupiditate tempore suscipit
+          inventore deserunt tenetur.
+        </p>
+
+        <div class="flex gap-3 justify-center">
+          <img class="w-9 h-9" src="./image/social (1).png" alt="">
+          <img class="w-9 h-9" src="./image/social (2).png" alt="">
+          <img class="w-9 h-9" src="./image/social (3).png" alt="">
+          <img class="w-9 h-9" src="./image/social (1).png" alt="">
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="flex flex-col items-center text-center">
+        <img
+          class="w-[200px] h-[200px] rounded-full object-cover mb-8"
+          src="./image/person_3.jpg"
+          alt="Tom Sharp"
+        >
+
+        <h3 class="font-semibold text-[20px] text-gray-600 mb-2">
+          Tom Sharp
+        </h3>
+
+        <p class="font-light text-[13px] text-gray-400 uppercase mb-6">
+          CO-FOUNDER, COO
+        </p>
+
+        <p class="text-gray-500 text-[16px] leading-8 max-w-[350px] mb-8">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi at
+          consequatur unde molestiae quidem provident voluptatum deleniti quo
+          iste error eos est praesentium distinctio cupiditate tempore suscipit
+          inventore deserunt tenetur.
+        </p>
+
+        <div class="flex gap-3 justify-center">
+          <img class="w-9 h-9" src="./image/social (1).png" alt="">
+          <img class="w-9 h-9" src="./image/social (2).png" alt="">
+          <img class="w-9 h-9" src="./image/social (3).png" alt="">
+          <img class="w-9 h-9" src="./image/social (1).png" alt="">
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="flex flex-col items-center text-center">
+        <img
+          class="w-[200px] h-[200px] rounded-full object-cover mb-8"
+          src="./image/person_4.jpg"
+          alt="Winston Hodson"
+        >
+
+        <h3 class="font-semibold text-[20px] text-gray-600 mb-2">
+          Winston Hodson
+        </h3>
+
+        <p class="font-light text-[13px] text-gray-400 uppercase mb-6">
+          MARKETING
+        </p>
+
+        <p class="text-gray-500 text-[16px] leading-8 max-w-[350px] mb-8">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi at
+          consequatur unde molestiae quidem provident voluptatum deleniti quo
+          iste error eos est praesentium distinctio cupiditate tempore suscipit
+          inventore deserunt tenetur.
+        </p>
+
+        <div class="flex gap-3 justify-center">
+          <img class="w-9 h-9" src="./image/social (1).png" alt="">
+          <img class="w-9 h-9" src="./image/social (2).png" alt="">
+          <img class="w-9 h-9" src="./image/social (3).png" alt="">
+          <img class="w-9 h-9" src="./image/social (1).png" alt="">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="border-t border-gray-200">
+ 
+  <!-- How it works section -->
+<section class="w-full py-20 bg-white">
+  <div class="w-[90%] mx-auto">
+
+    <!-- Section heading -->
+    <div class="mb-14">
+      <p class="text-[#46DDB0] tracking-[0.35em] text-sm uppercase mb-3">
+        How It Works
+      </p>
+
+      <h2 class="text-[#007bff] text-[36px] md:text-[42px] lg:text-[46px] font-bold">
+        How It Works
+      </h2>
+    </div>
+
+    <!-- Columns -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+
+      <!-- Card 1 -->
+      <div>
+        <h3 class="text-gray-600 text-[22px] mb-4">
+          Innovate
+        </h3>
+
+        <p class="text-gray-500 text-[16px] leading-8 mb-6">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Et praesentium eos nulla qui commodi consectetur beatae fugiat.
+          Veniam iste rerum perferendis.
+        </p>
+
+        <ul class="space-y-4 text-gray-500 text-[15px]">
+          <li class="flex items-center gap-4">
+            <img src="./image/check.png" class="w-4 h-4" alt="">
+            <span>Lorem ipsum dolor sit amet.</span>
+          </li>
+
+          <li class="flex items-center gap-4">
+            <img src="./image/check.png" class="w-4 h-4" alt="">
+            <span>Lorem ipsum dolor sit amet.</span>
+          </li>
+
+          <li class="flex items-center gap-4">
+            <img src="./image/check.png" class="w-4 h-4" alt="">
+            <span>Lorem ipsum dolor sit amet.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Card 2 -->
+      <div>
+        <h3 class="text-gray-600 text-[22px] mb-4">
+          Create
+        </h3>
+
+        <p class="text-gray-500 text-[16px] leading-8 mb-6">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Et praesentium eos nulla qui commodi consectetur beatae fugiat.
+          Veniam iste rerum perferendis.
+        </p>
+
+        <ul class="space-y-4 text-gray-500 text-[15px]">
+          <li class="flex items-center gap-4">
+            <img src="./image/check.png" class="w-4 h-4" alt="">
+            <span>Lorem ipsum dolor sit amet.</span>
+          </li>
+
+          <li class="flex items-center gap-4">
+            <img src="./image/check.png" class="w-4 h-4" alt="">
+            <span>Lorem ipsum dolor sit amet.</span>
+          </li>
+
+          <li class="flex items-center gap-4">
+            <img src="./image/check.png" class="w-4 h-4" alt="">
+            <span>Lorem ipsum dolor sit amet.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Card 3 -->
+      <div>
+        <h3 class="text-gray-600 text-[22px] mb-4">
+          Scale
+        </h3>
+
+        <p class="text-gray-500 text-[16px] leading-8 mb-6">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Et praesentium eos nulla qui commodi consectetur beatae fugiat.
+          Veniam iste rerum perferendis.
+        </p>
+
+        <ul class="space-y-4 text-gray-500 text-[15px]">
+          <li class="flex items-center gap-4">
+            <img src="./image/check.png" class="w-4 h-4" alt="">
+            <span>Lorem ipsum dolor sit amet.</span>
+          </li>
+
+          <li class="flex items-center gap-4">
+            <img src="./image/check.png" class="w-4 h-4" alt="">
+            <span>Lorem ipsum dolor sit amet.</span>
+          </li>
+
+          <li class="flex items-center gap-4">
+            <img src="./image/check.png" class="w-4 h-4" alt="">
+            <span>Lorem ipsum dolor sit amet.</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Our Services -->
+<section class="w-full bg-[#f8f9fa] py-20">
+  <div class="w-[90%] mx-auto">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <p class="text-[#46DDB0] tracking-[0.35em] text-sm font-semibold mb-3">
+        SERVICES
+      </p>
+
+      <h2 class="text-[#007bff] text-[36px] md:text-[44px] lg:text-[50px] font-bold">
+        Our Services
+      </h2>
+    </div>
+
+    <!-- Services grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+
+      <!-- Service 1 -->
+      <div class="flex gap-5">
+        <img class="w-12 h-12 object-contain" src="./image/refresh.png" alt="icon">
+
+        <div>
+          <h3 class="text-[22px] text-gray-600 mb-3">
+            Business Consulting
+          </h3>
+
+          <p class="text-gray-500 text-[16px] leading-8 mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Perferendis quis molestiae vitae eligendi at.
+          </p>
+
+          <a class="text-[15px] text-[#46DDB0]" href="#">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="flex gap-5">
+        <img class="w-12 h-12 object-contain" src="./image/refresh.png" alt="icon">
+
+        <div>
+          <h3 class="text-[22px] text-gray-600 mb-3">
+            Market Analysis
+          </h3>
+
+          <p class="text-gray-500 text-[16px] leading-8 mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Perferendis quis molestiae vitae eligendi at.
+          </p>
+
+          <a class="text-[15px] text-[#46DDB0]" href="#">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="flex gap-5">
+        <img class="w-12 h-12 object-contain" src="./image/refresh.png" alt="icon">
+
+        <div>
+          <h3 class="text-[22px] text-gray-600 mb-3">
+            User Monitoring
+          </h3>
+
+          <p class="text-gray-500 text-[16px] leading-8 mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Perferendis quis molestiae vitae eligendi at.
+          </p>
+
+          <a class="text-[15px] text-[#46DDB0]" href="#">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="flex gap-5">
+        <img class="w-12 h-12 object-contain" src="./image/refresh.png" alt="icon">
+
+        <div>
+          <h3 class="text-[22px] text-gray-600 mb-3">
+            Insurance Consulting
+          </h3>
+
+          <p class="text-gray-500 text-[16px] leading-8 mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Perferendis quis molestiae vitae eligendi at.
+          </p>
+
+          <a class="text-[15px] text-[#46DDB0]" href="#">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="flex gap-5">
+        <img class="w-12 h-12 object-contain" src="./image/refresh.png" alt="icon">
+
+        <div>
+          <h3 class="text-[22px] text-gray-600 mb-3">
+            Financial Investment
+          </h3>
+
+          <p class="text-gray-500 text-[16px] leading-8 mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Perferendis quis molestiae vitae eligendi at.
+          </p>
+
+          <a class="text-[15px] text-[#46DDB0]" href="#">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="flex gap-5">
+        <img class="w-12 h-12 object-contain" src="./image/refresh.png" alt="icon">
+
+        <div>
+          <h3 class="text-[22px] text-gray-600 mb-3">
+            Financial Management
+          </h3>
+
+          <p class="text-gray-500 text-[16px] leading-8 mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Perferendis quis molestiae vitae eligendi at.
+          </p>
+
+          <a class="text-[15px] text-[#46DDB0]" href="#">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Testimonial -->
+<section class="w-full py-20 bg-white">
+  <div class="w-[90%] mx-auto text-center">
+
+    <!-- Heading -->
+    <p class="text-[#46DDB0] tracking-[0.35em] text-sm font-semibold mb-3">
+      PEOPLE SAYS
+    </p>
+
+    <h2 class="text-[#007bff] text-[36px] md:text-[44px] lg:text-[50px] font-bold mb-16">
+      Testimonials
+    </h2>
+
+    <!-- Testimonial text -->
+    <p class="text-gray-500 italic leading-relaxed mx-auto mb-12
+              text-[24px] md:text-[30px] lg:text-[34px]
+              max-w-[1000px]">
+      “Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Consectetur unde reprehenderit aperiam quaerat fugiat repudiandae
+      explicabo animi minima fuga beatae illum eligendi incidunt consequatur.
+      Amet dolores excepturi earum unde iusto.”
+    </p>
+
+    <!-- Person -->
+    <div class="flex items-center justify-center gap-4 mb-10">
+      <img
+        class="w-[55px] h-[55px] rounded-full object-cover"
+        src="./image/person_2 (1).jpg"
+        alt="John Smith"
+      >
+
+      <p class="text-[16px] text-gray-500">
+        John Smith
+      </p>
+    </div>
+
+    <!-- Dots -->
+    <div class="flex justify-center items-center gap-3">
+      <span class="w-3 h-3 rounded-full bg-[#46DDB0]"></span>
+      <span class="w-3 h-3 rounded-full bg-gray-300"></span>
+      <span class="w-3 h-3 rounded-full bg-gray-300"></span>
+      <span class="w-3 h-3 rounded-full bg-gray-300"></span>
+    </div>
+
+  </div>
+</section>
+
+<!-- Thinkers Section -->
+<section class="w-full py-20">
   
+  <div class="w-[90%] lg:w-[80%] mx-auto grid 
+              grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+    <!-- LEFT SIDE -->
+    <div class="flex flex-col gap-10">
+
+      <!-- Text -->
+      <p class="text-[16px] md:text-[18px] text-gray-500 leading-[1.7]">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        Eveniet incidunt magnam corrupti, odit eos harum quaerat nostrum
+        voluptatibus aspernatur eligendi accusantium cum.
+      </p>
+
+      <!-- FEATURES -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+
+        <!-- Card 1 -->
+        <div class="flex flex-col gap-3">
+          <img class="w-10" src="./image/icon1.png" alt="icon">
+
+          <h5 class="text-[18px] font-medium text-gray-600">
+            Web & Mobile Specialties
+          </h5>
+
+          <p class="text-[15px] text-gray-500">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+
+          <a class="text-[#46DDB0] text-[14px]" href="#">
+            Learn More
+          </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flex flex-col gap-3">
+          <img class="w-10" src="./image/icon2.png" alt="icon">
+
+          <h5 class="text-[18px] font-medium text-gray-600">
+            Intuitive Thinkers
+          </h5>
+
+          <p class="text-[15px] text-gray-500">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+
+          <a class="text-[#46DDB0] text-[14px]" href="#">
+            Learn More
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE (IMAGE) -->
+    <div>
+      <img 
+        class="w-full max-w-[500px] mx-auto rounded-lg shadow"
+        src="./image/about_1.jpg" 
+        alt="workspace"
+      >
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Blog section -->
+<section class="w-full bg-[#f8f9fa] py-20">
+  <div class="w-[90%] mx-auto">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <p class="text-[#46DDB0] tracking-[0.35em] text-sm font-semibold mb-3">
+        BLOG
+      </p>
+
+      <h2 class="text-[#007bff] text-[36px] md:text-[44px] lg:text-[50px] font-bold">
+        Our Blog Posts
+      </h2>
+    </div>
+
+    <!-- Blog columns -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- Blog card 1 -->
+      <div>
+        <img class="w-full h-[240px] object-cover mb-6" src="./image/img_1.jpg" alt="blog image">
+
+        <h3 class="text-[20px] text-[#46DDB0] leading-7 mb-3">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        </h3>
+
+        <div class="flex flex-wrap items-center gap-2 text-[13px] mb-6">
+          <span class="text-gray-500">Ham Brook</span>
+          <span class="text-gray-400">•</span>
+          <span class="text-gray-500">Jan 18, 2019</span>
+          <span class="text-gray-400">•</span>
+          <span class="text-[#46DDB0]">News</span>
+        </div>
+
+        <p class="text-[15px] text-gray-500 leading-8 mb-5">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus eligendi
+          nobis ea maiores sapiente veritatis reprehenderit suscipit quaerat rerum
+          voluptatibus a eius.
+        </p>
+
+        <a href="#" class="text-[#46DDB0] text-[15px]">
+          Continue Reading...
+        </a>
+      </div>
+
+      <!-- Blog card 2 -->
+      <div>
+        <img class="w-full h-[240px] object-cover mb-6" src="./image/img_2.jpg" alt="blog image">
+
+        <h3 class="text-[20px] text-[#46DDB0] leading-7 mb-3">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        </h3>
+
+        <div class="flex flex-wrap items-center gap-2 text-[13px] mb-6">
+          <span class="text-gray-500">James Phelps</span>
+          <span class="text-gray-400">•</span>
+          <span class="text-gray-500">Jan 18, 2019</span>
+          <span class="text-gray-400">•</span>
+          <span class="text-[#46DDB0]">News</span>
+        </div>
+
+        <p class="text-[15px] text-gray-500 leading-8 mb-5">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus eligendi
+          nobis ea maiores sapiente veritatis reprehenderit suscipit quaerat rerum
+          voluptatibus a eius.
+        </p>
+
+        <a href="#" class="text-[#46DDB0] text-[15px]">
+          Continue Reading...
+        </a>
+      </div>
+
+      <!-- Blog card 3 -->
+      <div>
+        <img class="w-full h-[240px] object-cover mb-6" src="./image/img_1.jpg" alt="blog image">
+
+        <h3 class="text-[20px] text-[#46DDB0] leading-7 mb-3">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        </h3>
+
+        <div class="flex flex-wrap items-center gap-2 text-[13px] mb-6">
+          <span class="text-gray-500">James Phelps</span>
+          <span class="text-gray-400">•</span>
+          <span class="text-gray-500">Jan 18, 2019</span>
+          <span class="text-gray-400">•</span>
+          <span class="text-[#46DDB0]">News</span>
+        </div>
+
+        <p class="text-[15px] text-gray-500 leading-8 mb-5">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus eligendi
+          nobis ea maiores sapiente veritatis reprehenderit suscipit quaerat rerum
+          voluptatibus a eius.
+        </p>
+
+        <a href="#" class="text-[#46DDB0] text-[15px]">
+          Continue Reading...
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Service form -->
+<section class="w-full bg-[#f8f9fa] py-20">
+  <div class="w-[90%] mx-auto">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <p class="text-[#46DDB0] tracking-[0.35em] text-sm font-semibold mb-3">
+        SERVICES
+      </p>
+
+      <h2 class="text-[#007bff] text-[36px] md:text-[44px] lg:text-[50px] font-bold">
+        Our Services
+      </h2>
+    </div>
+
+    <!-- Form + contact info -->
+    <div class="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-8">
+
+      <!-- Form box -->
+      <div class="bg-white py-12 px-6 md:px-10">
+        <h4 class="text-[28px] mb-10">Contact Form</h4>
+
+        <form>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="text-[15px]">First Name</label>
+              <input class="w-full h-12 rounded-full border border-gray-300 px-5 mt-3 mb-5 outline-none" type="text">
+            </div>
+
+            <div>
+              <label class="text-[15px]">Last Name</label>
+              <input class="w-full h-12 rounded-full border border-gray-300 px-5 mt-3 mb-5 outline-none" type="text">
+            </div>
+          </div>
+
+          <div>
+            <label class="text-[15px]">Email</label>
+            <input class="w-full h-12 rounded-full border border-gray-300 px-5 mt-3 mb-5 outline-none" type="email">
+          </div>
+
+          <div>
+            <label class="text-[15px]">Subject</label>
+            <input class="w-full h-12 rounded-full border border-gray-300 px-5 mt-3 mb-5 outline-none" type="text">
+          </div>
+
+          <div>
+            <label class="text-[15px]">Message</label>
+            <textarea
+              class="w-full h-40 rounded-[20px] border border-gray-300 px-5 py-4 mt-3 mb-5 outline-none resize-none"
+              placeholder="Write your notes or questions here..."
+            ></textarea>
+          </div>
+
+          <button class="bg-[#46DDB0] py-3 px-8 text-[14px] rounded-full text-white">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+      <!-- Contact info box -->
+      <div class="bg-white py-10 px-8 h-fit">
+        <div class="mb-8">
+          <h6 class="text-[17px] font-bold mb-2">Address</h6>
+          <p class="text-[15px] text-gray-500 leading-7">
+            203 Fake St. Mountain View, San Francisco, California, USA
+          </p>
+        </div>
+
+        <div class="mb-8">
+          <h6 class="text-[17px] font-bold mb-2">Phone</h6>
+          <p class="text-[#46DDB0] text-[15px]">+1 232 3235 324</p>
+        </div>
+
+        <div>
+          <h6 class="text-[17px] font-bold mb-2">Email Address</h6>
+          <p class="text-[#46DDB0] text-[15px]">youremail@domain.com</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+   
+        <!-- get started -->
+         <section class=" flex justify-center items-center bg-[#46DDB0] h-30 w-full">
+          <p class="text-[30px] text-[#fff] font-medium">Let's Get Started</p>
+         </section>
+
+
+     <!-- footer -->
+      <footer class="bg-[#222222] text-white px-6 py-16">
+
+        <!-- Footer main container -->
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+
+          <!-- Column 1: About Us -->
+          <div>
+            <h3 class="text-xl font-semibold mb-6">About Us</h3>
+
+            <p class="text-gray-400 leading-8">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Neque facere laudantium magnam voluptatum autem. Amet aliquid
+              nesciunt veritatis aliquam.
+            </p>
+          </div>
+
+        <!-- Column 2: Quick Links -->
+        <div>
+          <h3 class="text-xl font-semibold mb-6">Quick Links</h3>
+
+          <ul class="space-y-4 text-gray-300">
+            <li><a href="#" class="hover:text-teal-400">About Us</a></li>
+            <li><a href="#" class="hover:text-teal-400">Services</a></li>
+            <li><a href="#" class="hover:text-teal-400">Testimonials</a></li>
+            <li><a href="#" class="hover:text-teal-400">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Follow Us -->
+        <div>
+          <h3 class="text-xl font-semibold mb-6">Follow Us</h3>
+
+          <div class="flex items-center gap-8 text-xl">
+            <a href="#" class="hover:text-teal-400">f</a>
+            <a href="#" class="hover:text-teal-400">t</a>
+            <a href="#" class="hover:text-teal-400">◎</a>
+            <a href="#" class="hover:text-teal-400">in</a>
+          </div>
+        </div>
+
+        <!-- Column 4: Subscribe Newsletter -->
+        <div>
+          <h3 class="text-xl font-semibold mb-6">Subscribe Newsletter</h3>
+
+          <form class="flex w-full">
+            <input
+              type="email"
+              placeholder="Enter Email"
+              class="w-full bg-transparent border border-gray-500 text-white placeholder:text-gray-400 px-5 py-3 outline-none rounded-l-full"
+            />
+
+            <button
+              type="submit"
+              class="bg-teal-400 text-gray-800 px-6 py-3 rounded-r-full hover:bg-teal-300"
+            >
+              Send
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="max-w-7xl mx-auto mt-20 text-center">
+        <p class="text-gray-400">
+          Copyright ©2026 All rights reserved | This template is made with ♥ by Colorlib
+        </p>
+      </div>
+
+    </footer>
+
+          
+         
+      
 </body>
 </html>
